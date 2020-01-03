@@ -3,7 +3,7 @@ This project represent 5 calsses:
 - Node Class:
 This class will build a single node.
 Each node contains:
-Key - the ID of the created node in the graph.
+.Key - the ID of the created node in the graph.
 Tag - the tag of the current node is going to change if we will visit the nod .
 Weight - Each node will have a weight that will represented the cost that will take you to get throw this node.
 Location - Each node will have a location (x,y,z) . it will help us after to build the graph.
