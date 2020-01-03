@@ -13,7 +13,7 @@ In order to build Node there is some constructor:
 - Constructor that get: key, location ,weight and tag.
 - Copy constructor .
 - Edge Class:
-This class will build a single node.
+This class will build a single edge.
 Each Edge contain:
 Src - from witch nod the edge is coming from (we will find this node with his key).
 Dest - the detestation of the edge . that mean the node we are headed to (we will find this node with his key) .
@@ -24,8 +24,11 @@ In order to build Edge there is some constructor:
 - Defult constructor.
 - Constructor that get Src, Dest, Weight and tag.
 - Copy constructor.
-- DGraph Class:
-our graph data is save in a Hash table . we have one Hash table for all our nods and one more for our edge(we can find by the src\des)
+- DGraph Class: will build a graph that that its built by points and edges. 
+each graph contain a collection of node (with the help of 
+node class) and a collectiom of edges (with the help of edges class)
+our graph data is save in a Hash table . 
+we have one Hash table for all our nods and one more for our edge(we can find by the src\des)
 main methods:
 AddNode: This method will add a node to the graph.
 Connect: This method connect between 2 node(src,des) and like this we have our new edge in the graph.
@@ -38,7 +41,7 @@ Node size.
 GetMC: bring the modeCount
 - GUI Class
 This class draw the the grap.
-- Graph_Algo Class:
+- Graph_Algo Class: In this class we have difrent algoritems that solve diffrents problems on our graph! 
 Init: This method will get a graph from the user or from a file and create a Dgraph.
 Copy: This method will copy(a deep copy) this graph.
 Save: This method saves the graph to a file.
