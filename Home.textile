@@ -23,7 +23,7 @@ In order to build nodedata there is some constructor:
 This class will build an edge between two nodes.
 Each Edge contain:
 *Src* - the node the edge is coming from.
-*Dest* - the detestation of the edge -that mean the node we are headed to .
+*Dest* - the detestation of the edge,that mean the node we are headed to .
 *Tag* - the tag of the current edge ,tag is something build for us to mark in some functions if we will visit the edge
 *Weight* - Each edge will have a weight that will represented the cost you have if you choose this edge.
 *Info*- this is for us to have info on what we are working on.
@@ -51,7 +51,7 @@ In this class we have difrent algoritems that solve diffrents problems on our gr
 *Init:* This method will get a graph from the user or from a file and create the graph.
 *Copy:* This method will copy a graph.
 *Save:* This method saves the graph as a file.
-*IsConnected:This method will check if the graph is connect.
+*IsConnected:* This method will check if the graph is connect.
 A connect graph is a graph witch each node can get to all other 
 node in the graph.
 when we want to connect a new edge,if this edge is already exist(we have this src and dest but not the same weight) we will add the new edge with the new weight. 
