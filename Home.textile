@@ -1,5 +1,6 @@
+*Welcome to the OBeEX2 wiki- The maze of waze!*
+***
 
-****Welcome to the OBeEX2 wiki- The maze of waze!*
 This project represent 5 calsses:
 - nodedata Class:
 This class will build a single node,Each node contains:
