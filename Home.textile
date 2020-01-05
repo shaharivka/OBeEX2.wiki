@@ -1,6 +1,6 @@
 Welcome to the OBeEX2 wiki!
 This project represent 5 calsses:
-- Node Class:
+- nodedata Class:
 This class will build a single node.
 Each node contains:
 Key - the ID of the created node in the graph.
@@ -12,7 +12,7 @@ In order to build Node there is some constructor:
 - Defult constructor 
 - Constructor that get: key, location ,weight and tag.
 - Copy constructor .
-- Edge Class:
+- edgedata Class:
 This class will build a single edge.
 Each Edge contain:
 Src - from witch nod the edge is coming from (we will find this node with his key).
