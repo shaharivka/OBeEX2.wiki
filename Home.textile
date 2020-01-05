@@ -4,13 +4,13 @@ This project represent 5 calsses:
 This class will build a single node,Each node contains:
 #  Key 
 - the ID of the created node in the graph.
-#Tag
+# Tag
  - the tag of the current node. Tag is something build for us to mark in some functions if we will visit the node .
-#Weight 
+# Weight 
 - Each node will have a weight that will represented the cost that will take you to get throw this node.
-#Location 
+# Location 
 - Each node will have his own location (x,y,z) 
-#Info 
+# Info 
 - A string that helps us save information about a node.
 In order to build nodedata there is some constructor:
 - Defult constructor 
